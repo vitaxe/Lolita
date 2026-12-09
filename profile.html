@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lolita | Профиль</title>
+
+    <link rel="icon" href="assets/logo/lil-logo.png">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/profile.css">
+</head>
+
+<body>
+    <div class="container_header_main_footer">
+        <div class="container_header_main">
+            <script src="js/header.js"></script>
+            <noscript><nav class="noscript-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="aboutUs.html">О нас</a><a href="contacts.html">Контакты</a></nav></noscript>
+<span id="content" tabindex="-1"></span><main class="page-main">
+<div class="profile_wrapper">
+    <form action="profile.html" class="image_block" method="get">
+        <img src="assets/pictures/profile/girl.png" alt="Аватар" id="imagePreview">
+
+        <label class="input-file-wrapper">
+            <input type="file" name="image" id="imageInput" accept="image/*">
+            <span class="input-file-button">Выберите изображение</span>
+        </label>
+
+        <button type="submit" class="save_image">Сохранить изображение</button>
+    </form>
+    <div class="right_side_info">
+        <form action="profile.html" method="get" class="pre-info">
+            <div class="persona">
+                <h3>Личная информация</h3>
+                <div class="persona-input">
+                    <div class="first-lvl">
+                        <div class="name-input">
+                            <label for="first_name">Имя</label>
+                            <input type="text" id="first_name" name="first_name" placeholder="Имя">
+                        </div>
+                        <div class="name-input">
+                            <label for="last_name">Фамилия</label>
+                            <input type="text" id="last_name" name="last_name" placeholder="Фамилия">
+                        </div>
+                        <div class="name-input">
+                            <label for="birth_date">Дата рождения</label>
+                            <input type="date" id="birth_date" name="birth_date">
+                        </div>
+                        <div class="gender-select">
+                            <label for="gender">Пол</label>
+                            <select id="gender" name="gender">
+                                <option value="female" selected>Женщина</option>
+                                <option value="male">Мужчина</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="adress">
+                        <label for="address">Адрес</label>
+                        <input type="text" id="address" name="address" placeholder="Адрес">
+                    </div>
+                </div>
+            </div>
+            <div class="contacts">
+                <h3>Контакты</h3>
+                <div class="mail-number">
+                    <div class="name-input">
+                        <label for="email">Электронная почта</label>
+                        <input type="email" id="email" name="email" placeholder="email">
+                    </div>
+                    <div class="name-input">
+                        <label for="phone">Номер телефона</label>
+                        <input type="tel" class="mask-phone form-control" name="phone" id="phone" placeholder="+7(000)-000-00-00" pattern="\+7\([0-9]{3}\)-[0-9]{3}-[0-9]{2}-[0-9]{2}" title="Формат: +7(000)-000-00-00">
+                    </div>
+                </div>
+            </div>
+            <div class="exit_profile">
+                <button class="exit" type="submit">Сохранить изменения</button>
+                <a class="exit" href="index.html">Выйти</a>
+            </div>
+        </form>
+
+        <table class="order-status">
+            <caption>Оформленные заказы</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Номер заказа</th>
+                    <th scope="col">Дата оформления</th>
+                    <th scope="col">Стоимость заказа</th>
+                    <th scope="col">Статус</th>
+                    <th scope="col">Тип оплаты</th>
+                    <th scope="col">Товары</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td data-label="ID">1</td>
+                    <td data-label="Дата">24.11.2026</td>
+                    <td data-label="Итог. цена">14 525 руб.</td>
+                    <td data-label="Статус">в обработке</td>
+                    <td data-label="Тип оплаты">Наличными</td>
+                    <td>
+                        <details>
+                            <summary class="btn-details">Подробнее</summary>
+                            <div class="order-items">
+                                <ul>
+                                    <li><img src="products/images/dress2.jpg" alt="" width="50"> Платье «Тёмно-синий классик» — 1 шт. × 10 625руб.</li>
+                                    <li><img src="products/images/wig4.jpg" alt="" width="50"> Парик «Летучая мышь» — 1 шт. × 3 900руб.</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+</main>        </div>
+
+        <script src="js/footer.js"></script>
+        <noscript><footer class="footer"><div class="wrapper"><p class="noscript-footer">© 2026 Lolita</p></div></footer></noscript>
+    </div>
+</body>
+
+</html>

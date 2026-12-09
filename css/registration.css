@@ -1,0 +1,133 @@
+input {
+    outline: none;
+}
+
+.reg-form {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 100%;
+    max-width: 1500px;
+    margin: 50px auto;
+}
+
+.reg-form img {
+    height: 800px;
+    border-radius: 20px;
+    width: auto;
+}
+
+.reg {
+    display: flex;
+    flex-direction: column;
+    font-size: 16pt;
+    color: #181F0F;
+    font-weight: bold;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.col-btns {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.col-btns span {
+    text-align: center;
+    color: rgba(0, 0, 0, 0.507);
+    font-size: 14px;
+}
+
+.col-btns span a {
+    color: black;
+    font-size: 18px;
+}
+
+.col-form-date {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.col-form-date label {
+    opacity: .6;
+    font-size: 12px;
+}
+
+.reg input {
+    border: none;
+    border-bottom: 1px solid #181f0f73;
+    height: 30px;
+    width: 350px;
+    font-size: 12pt;
+    color: #181f0f73;
+}
+
+.reg select {
+    border: none;
+    border-bottom: 1px solid #181f0f73;
+    height: 30px;
+    width: 350px;
+    font-size: 12pt;
+    color: #181f0fc2;
+    cursor: pointer;
+}
+
+.reg button {
+    border: none;
+    font-size: 14pt;
+    font-weight: bold;
+    color: #fff;
+    background-color: #181F0F;
+    border-radius: 50px;
+    padding: 20px 40px;
+    cursor: pointer;
+}
+
+.reg a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.error-block {
+    color: red;
+    padding: 10px 0;
+    font-size: 10px;
+    margin-top: -50px;
+    align-self: flex-start;
+}
+/* ---------- Адаптив ---------- */
+.reg input,
+.reg select {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+@media (max-width: 1200px) {
+    .reg-form {
+        margin-top: 110px;
+    }
+}
+
+@media (max-width: 480px) {
+    .reg {
+        width: 100%;
+        padding: 0 20px;
+        box-sizing: border-box;
+        font-size: 15pt;
+        gap: 36px;
+    }
+
+    .reg input,
+    .reg select {
+        width: 100%;
+    }
+
+    .col-form-date {
+        width: 100%;
+    }
+}

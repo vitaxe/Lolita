@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lolita | Регистрация</title>
+
+    <link rel="icon" href="assets/logo/lil-logo.png">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/registration.css">
+</head>
+
+<body>
+    <div class="container_header_main_footer">
+        <div class="container_header_main">
+            <script src="js/header.js"></script>
+            <noscript><nav class="noscript-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="aboutUs.html">О нас</a><a href="contacts.html">Контакты</a></nav></noscript>
+<span id="content" tabindex="-1"></span><main class="page-main">
+<form class="reg-form" action="sign_in.html" method="get">
+    <div class="reg">
+        Зарегистрироваться
+
+        <input type="text" id="name" placeholder="Имя" minlength="2" maxlength="50" required>
+        <input type="text" id="lastname" placeholder="Фамилия" minlength="2" maxlength="50" required>
+        <select id="gender" required>
+            <option value="female" selected>Женщина</option>
+            <option value="male">Мужчина</option>
+        </select>
+        <div class="col-form-date">
+            <input type="date" id="dateBirthday" min="1926-01-01" max="2021-01-01" required>
+            <label for="dateBirthday">Дата рождения</label>
+        </div>
+        <input type="text" id="address" placeholder="Адрес" minlength="5" required>
+        <input type="email" id="email" placeholder="email" required>
+        <input type="password" id="password" placeholder="Пароль" minlength="6" required>
+
+        <div class="col-btns">
+            <button type="submit">Зарегистрироваться</button>
+            <span>Есть аккаунт? <br> <a href="sign_in.html">Войти</a></span>
+        </div>
+    </div>
+</form>
+</main>        </div>
+
+        <script src="js/footer.js"></script>
+        <noscript><footer class="footer"><div class="wrapper"><p class="noscript-footer">© 2026 Lolita</p></div></footer></noscript>
+    </div>
+</body>
+
+</html>

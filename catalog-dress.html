@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lolita | Каталог</title>
+
+    <link rel="icon" href="assets/logo/lil-logo.png">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/catalog.css">
+</head>
+
+<body>
+    <div class="container_header_main_footer">
+        <div class="container_header_main">
+            <script src="js/header.js"></script>
+            <noscript><nav class="noscript-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="aboutUs.html">О нас</a><a href="contacts.html">Контакты</a></nav></noscript>
+<span id="content" tabindex="-1"></span><main class="page-main">
+<input type="checkbox" id="sort" class="sort-toggle">
+<div class="menu wrapper_catalog">
+    <div class="other-page">
+        <a href="catalog.html">ВСЕ</a>
+    </div>
+    <div class="other-page">
+        <a href="catalog-sale.html">СКИДКИ</a>
+    </div>
+    <div class="other-page">
+        <a href="catalog-new.html">НОВИНКИ</a>
+    </div>
+    <div class="hits">
+        <a href="catalog-dress.html">ПЛАТЬЯ</a>
+    </div>
+    <div class="other-page">
+        <a href="catalog-parasol.html">ПАРАСОЛИ</a>
+    </div>
+    <div class="other-page">
+        <a href="catalog-head.html">ГОЛОВНЫЕ УБОРЫ</a>
+    </div>
+    <div class="other-page">
+        <a href="catalog-shoes.html">ОБУВЬ</a>
+    </div>
+    <div class="other-page">
+        <a href="catalog-wig.html">ПАРИКИ</a>
+    </div>
+    <div class="other-page">
+        <a href="catalog-jewelry.html">БИЖУТЕРИЯ</a>
+    </div>
+    <div class="filter">
+        <label for="sort" class="filter-btn" title="Сортировать по цене">
+            <img src="assets/icons/icons8-sorting-arrows-24.png" alt="Сортировать по цене">
+        </label>
+    </div>
+</div>
+
+<form class="search-bar wrapper_catalog" id="search-form" role="search" autocomplete="off">
+    <div class="search-field">
+        <svg class="search-ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#181F0F" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+        <input type="search" id="search-input" name="q" list="search-suggest" placeholder="Поиск по магазину, например: розовое платье до 9000" aria-label="Поиск по магазину">
+        <button type="button" class="search-clear" id="search-clear" aria-label="Очистить поиск" hidden>&times;</button>
+        <datalist id="search-suggest"></datalist>
+    </div>
+    <select id="search-sort" class="search-sort" aria-label="Сортировка результатов" hidden>
+        <option value="rel">По релевантности</option>
+        <option value="asc">Сначала дешевле</option>
+        <option value="desc">Сначала дороже</option>
+    </select>
+    <button type="submit" class="search-btn">Найти</button>
+</form>
+<div class="search-hints wrapper_catalog" id="search-hints">
+    <span>Попробуйте:</span>
+    <button type="button" data-q="платье">платье</button>
+    <button type="button" data-q="парик">парик</button>
+    <button type="button" data-q="розовый">розовый</button>
+    <button type="button" data-q="туфли">туфли</button>
+    <button type="button" data-q="скидка">скидка</button>
+    <button type="button" data-q="до 6000">до 6000</button>
+</div>
+<p class="search-status wrapper_catalog" id="search-status" role="status" aria-live="polite"></p>
+<div class="items search-items" id="search-results" hidden></div>
+<div class="items" id="catalog-items">
+    <div class="item" style="--i: 0;">
+        <div class="pic-side">
+            <a href="products/itemCard-1.html" class="pic-link">
+                <img src="products/images/dress.png" alt="Платье «Нежный классик»" class="imgCatalog" loading="lazy">
+            </a>
+            <div class="tags"><span class="tag tag-new">Новинка</span></div>
+            <div class="pick-btns pick-btns-item">
+                <a href="products/itemCard-1.html" class="go-to-card" title="Открыть">
+                    <img src="assets/icons/catalogbag.png" alt="Перейти в карточку">
+                </a>
+                <a href="favorite.html" class="favorite-btn" title="В избранное">
+                    <img src="assets/icons/catalogheart.png" alt="В избранное">
+                </a>
+            </div>
+        </div>
+        <div class="text-side">
+            <span class="item-type">Платья</span>
+            <a href="products/itemCard-1.html" class="name">Платье «Нежный классик»</a>
+            <div class="price">6 900 ₽</div>
+        </div>
+    </div>
+    <div class="item" style="--i: 1;">
+        <div class="pic-side">
+            <a href="products/itemCard-4.html" class="pic-link">
+                <img src="products/images/dress3.jpg" alt="Платье «Розовый сад»" class="imgCatalog" loading="lazy">
+            </a>
+            <div class="tags"><span class="tag tag-new">Новинка</span></div>
+            <div class="pick-btns pick-btns-item">
+                <a href="products/itemCard-4.html" class="go-to-card" title="Открыть">
+                    <img src="assets/icons/catalogbag.png" alt="Перейти в карточку">
+                </a>
+                <a href="favorite.html" class="favorite-btn" title="В избранное">
+                    <img src="assets/icons/catalogheart.png" alt="В избранное">
+                </a>
+            </div>
+        </div>
+        <div class="text-side">
+            <span class="item-type">Платья</span>
+            <a href="products/itemCard-4.html" class="name">Платье «Розовый сад»</a>
+            <div class="price">8 700 ₽</div>
+        </div>
+    </div>
+    <div class="item" style="--i: 2;">
+        <div class="pic-side">
+            <a href="products/itemCard-2.html" class="pic-link">
+                <img src="products/images/dress1.jpg" alt="Платье «Кремовый ангел»" class="imgCatalog" loading="lazy">
+            </a>
+            <div class="tags"></div>
+            <div class="pick-btns pick-btns-item">
+                <a href="products/itemCard-2.html" class="go-to-card" title="Открыть">
+                    <img src="assets/icons/catalogbag.png" alt="Перейти в карточку">
+                </a>
+                <a href="favorite.html" class="favorite-btn" title="В избранное">
+                    <img src="assets/icons/catalogheart.png" alt="В избранное">
+                </a>
+            </div>
+        </div>
+        <div class="text-side">
+            <span class="item-type">Платья</span>
+            <a href="products/itemCard-2.html" class="name">Платье «Кремовый ангел»</a>
+            <div class="price">9 800 ₽</div>
+        </div>
+    </div>
+    <div class="item" style="--i: 3;">
+        <div class="pic-side">
+            <a href="products/itemCard-5.html" class="pic-link">
+                <img src="products/images/dress4.jpg" alt="Платье «Морская сказка»" class="imgCatalog" loading="lazy">
+            </a>
+            <div class="tags"></div>
+            <div class="pick-btns pick-btns-item">
+                <a href="products/itemCard-5.html" class="go-to-card" title="Открыть">
+                    <img src="assets/icons/catalogbag.png" alt="Перейти в карточку">
+                </a>
+                <a href="favorite.html" class="favorite-btn" title="В избранное">
+                    <img src="assets/icons/catalogheart.png" alt="В избранное">
+                </a>
+            </div>
+        </div>
+        <div class="text-side">
+            <span class="item-type">Платья</span>
+            <a href="products/itemCard-5.html" class="name">Платье «Морская сказка»</a>
+            <div class="price">10 300 ₽</div>
+        </div>
+    </div>
+    <div class="item" style="--i: 4;">
+        <div class="pic-side">
+            <a href="products/itemCard-21.html" class="pic-link">
+                <img src="products/images/dress-green-apron.jpg" alt="Платье «Лилия»" class="imgCatalog" loading="lazy">
+            </a>
+            <div class="tags"><span class="tag tag-new">Новинка</span></div>
+            <div class="pick-btns pick-btns-item">
+                <a href="products/itemCard-21.html" class="go-to-card" title="Открыть">
+                    <img src="assets/icons/catalogbag.png" alt="Перейти в карточку">
+                </a>
+                <a href="favorite.html" class="favorite-btn" title="В избранное">
+                    <img src="assets/icons/catalogheart.png" alt="В избранное">
+                </a>
+            </div>
+        </div>
+        <div class="text-side">
+            <span class="item-type">Платья</span>
+            <a href="products/itemCard-21.html" class="name">Платье «Лилия»</a>
+            <div class="price">11 900 ₽</div>
+        </div>
+    </div>
+    <div class="item" style="--i: 5;">
+        <div class="pic-side">
+            <a href="products/itemCard-3.html" class="pic-link">
+                <img src="products/images/dress2.jpg" alt="Платье «Тёмно-синий классик»" class="imgCatalog" loading="lazy">
+            </a>
+            <div class="tags"><span class="tag tag-sale">−15%</span></div>
+            <div class="pick-btns pick-btns-item">
+                <a href="products/itemCard-3.html" class="go-to-card" title="Открыть">
+                    <img src="assets/icons/catalogbag.png" alt="Перейти в карточку">
+                </a>
+                <a href="favorite.html" class="favorite-btn" title="В избранное">
+                    <img src="assets/icons/catalogheart.png" alt="В избранное">
+                </a>
+            </div>
+        </div>
+        <div class="text-side">
+            <span class="item-type">Платья</span>
+            <a href="products/itemCard-3.html" class="name">Платье «Тёмно-синий классик»</a>
+            <div class="price_new">
+                            <del class="price_del">12 500 ₽</del>
+                            <div class="price">10 625 ₽</div>
+                        </div>
+        </div>
+    </div>
+    <div class="item" style="--i: 6;">
+        <div class="pic-side">
+            <a href="products/itemCard-6.html" class="pic-link">
+                <img src="products/images/dress5.jpg" alt="Платье «Готическая библиотека»" class="imgCatalog" loading="lazy">
+            </a>
+            <div class="tags"><span class="tag tag-new">Новинка</span></div>
+            <div class="pick-btns pick-btns-item">
+                <a href="products/itemCard-6.html" class="go-to-card" title="Открыть">
+                    <img src="assets/icons/catalogbag.png" alt="Перейти в карточку">
+                </a>
+                <a href="favorite.html" class="favorite-btn" title="В избранное">
+                    <img src="assets/icons/catalogheart.png" alt="В избранное">
+                </a>
+            </div>
+        </div>
+        <div class="text-side">
+            <span class="item-type">Платья</span>
+            <a href="products/itemCard-6.html" class="name">Платье «Готическая библиотека»</a>
+            <div class="price">13 900 ₽</div>
+        </div>
+    </div>
+</div>
+</main>        </div>
+
+        <script src="js/footer.js"></script>
+        <noscript><footer class="footer"><div class="wrapper"><p class="noscript-footer">© 2026 Lolita</p></div></footer></noscript>
+    </div>
+<script src="products/products.js"></script>
+<script src="js/search.js"></script>
+</body>
+
+</html>

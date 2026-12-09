@@ -1,0 +1,168 @@
+/* ================= Страница «О нас» =================
+   Цвета сайта: тёмно-зелёный #181f0f и розовый #ff9696 */
+.nav-aboutus {
+    color: #ffffff;
+    border-radius: 10px;
+}
+
+.about {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 24px 90px;
+    box-sizing: border-box;
+    color: #181f0f;
+}
+
+/* ---------- Вступление ---------- */
+.about-intro {
+    max-width: 780px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.about-intro h1 {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: bold;
+    line-height: 1.15;
+}
+
+.about-intro h1::after {
+    content: "";
+    display: block;
+    width: 52px;
+    height: 4px;
+    margin: 16px auto 0;
+    border-radius: 4px;
+    background: #ff9696;
+}
+
+.about-intro p {
+    margin-top: 22px;
+    font-size: 14pt;
+    line-height: 1.6;
+    color: #33402a;
+}
+
+/* ---------- Фото-баннер ---------- */
+.about-banner {
+    border-radius: 24px;
+    overflow: hidden;
+    background: #ffe3e3;
+}
+
+.about-banner img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1920 / 402;
+    object-fit: cover;
+}
+
+/* ---------- Что мы предлагаем ---------- */
+.about-offer {
+    margin-top: 70px;
+}
+
+.about-offer h2 {
+    font-size: clamp(24px, 3vw, 32px);
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 34px;
+}
+
+.about-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.about-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 30px 26px;
+    border-radius: 20px;
+    background: #ffe3e3;
+    color: #181f0f;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 28px rgba(255, 150, 150, .35);
+}
+
+.about-card-dark {
+    background: #181f0f;
+    color: #ffffff;
+}
+
+.about-ico {
+    color: #181f0f;
+    margin-bottom: 4px;
+}
+
+.about-card-dark .about-ico {
+    color: #ff9696;
+}
+
+.about-card h3 {
+    font-size: 15pt;
+    font-weight: bold;
+    line-height: 1.25;
+}
+
+.about-card p {
+    font-size: 11.5pt;
+    line-height: 1.6;
+}
+
+/* ---------- Адаптив ---------- */
+@media (max-width: 1200px) {
+    .about {
+        padding-top: 100px;
+    }
+}
+
+@media (max-width: 1050px) {
+    .about-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .about {
+        padding: 90px 16px 60px;
+    }
+
+    .about-intro {
+        margin-bottom: 28px;
+    }
+
+    .about-intro p {
+        font-size: 12.5pt;
+    }
+
+    .about-banner {
+        border-radius: 16px;
+    }
+
+    .about-banner img {
+        aspect-ratio: 16 / 9;
+        object-position: 28% center;
+    }
+
+    .about-offer {
+        margin-top: 50px;
+    }
+
+    .about-cards {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .about-card {
+        padding: 24px 20px;
+    }
+}

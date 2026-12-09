@@ -1,0 +1,21 @@
+.order-success{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 50px;
+    height: auto;
+    margin: 300px 0;
+}
+
+.order-success h1{
+    font-size: 24px;
+    font-weight:700;
+}
+
+.order-success a{
+    background-color: #181F0F;
+    color: #fff;
+    padding: 20px;
+    border-radius: 40px;
+}

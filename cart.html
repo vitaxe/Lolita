@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lolita | Корзина</title>
+
+    <link rel="icon" href="assets/logo/lil-logo.png">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+
+<body>
+    <div class="container_header_main_footer">
+        <div class="container_header_main">
+            <script src="js/header.js"></script>
+            <noscript><nav class="noscript-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="aboutUs.html">О нас</a><a href="contacts.html">Контакты</a></nav></noscript>
+<span id="content" tabindex="-1"></span><main class="page-main">
+<div class="info wrapper">
+    <div class="head-line">
+        <div class="order">Ваш заказ</div>
+    </div>
+
+    <div class="block_cart">
+            <div class="card">
+                <div class="card-left">
+                    <img src="products/images/dress2.jpg" alt="Платье «Тёмно-синий классик»">
+                </div>
+                <div class="card-right">
+                    <h3>Платье «Тёмно-синий классик»</h3>
+                    <p class="description">Размер: M</p>
+                    <div class="price-block">
+                        <span class="price">10 625 руб.</span>
+                        <div class="quantity-control">
+                            <input type="number" value="1" min="1" aria-label="Количество">
+                        </div>
+                    </div>
+                </div>
+                <div class="delete-btn">
+                    <a href="#" aria-label="Удалить"><img src="assets/icons/trash.png" alt="Удалить"></a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-left">
+                    <img src="products/images/wig4.jpg" alt="Парик «Летучая мышь»">
+                </div>
+                <div class="card-right">
+                    <h3>Парик «Летучая мышь»</h3>
+                    <p class="description">Размер: не указан</p>
+                    <div class="price-block">
+                        <span class="price">3 900 руб.</span>
+                        <div class="quantity-control">
+                            <input type="number" value="1" min="1" aria-label="Количество">
+                        </div>
+                    </div>
+                </div>
+                <div class="delete-btn">
+                    <a href="#" aria-label="Удалить"><img src="assets/icons/trash.png" alt="Удалить"></a>
+                </div>
+            </div>
+    </div>
+
+    <div class="total-price-box">
+        <strong>Итого:</strong>
+        <span>14 525 руб.</span>
+    </div>
+
+    <form action="order_success.html" method="get" class="checkout-form">
+        <label><input type="radio" name="payment_method" value="cash" checked> Наличными</label>
+        <label><input type="radio" name="payment_method" value="card"> Безналичный расчёт</label>
+        <button type="submit" class="btn-checkout">Оформить заказ</button>
+    </form>
+</div>
+</main>        </div>
+
+        <script src="js/footer.js"></script>
+        <noscript><footer class="footer"><div class="wrapper"><p class="noscript-footer">© 2026 Lolita</p></div></footer></noscript>
+    </div>
+</body>
+
+</html>

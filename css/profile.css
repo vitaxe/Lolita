@@ -1,0 +1,507 @@
+.profile_wrapper {
+    max-width: 1360px;
+    width: 100%;
+    margin: 150px auto;
+    display: flex;
+    gap: 50px;
+    justify-content: space-evenly;
+    font-size: 14pt;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 1640px) {
+    .profile_wrapper {
+        padding: 50px 10px;
+        margin: 0 !important;
+    }
+}
+
+@media (max-width: 1200px) {
+    .profile_wrapper {
+        margin-top: 130px !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .profile_wrapper {
+        margin-top: 70px !important;
+    }
+}
+
+.pre-info {
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.persona {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.image_block {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 350px;
+    width: 100%;
+    align-items: center;
+}
+
+.image_block img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 9999px;
+}
+
+.right_side_info {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    max-width: 800px;
+    width: 100%;
+}
+
+.info {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.data {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+.persona {
+    display: flex;
+    flex-direction: column;
+    font-size: 18pt;
+    color: #181f0f;
+}
+
+.persona-input {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.first-lvl {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.name-input,
+.gender-select {
+    display: flex;
+    flex-direction: column;
+    color: #181f0f73;
+    font-size: 14pt;
+    gap: 10px;
+}
+
+.gender-select select {
+    border: none;
+    border-bottom: #181f0f73 1px solid;
+    color: #181F0F;
+}
+
+.name-input input {
+    border: none;
+    border-bottom: #181f0f73 1px solid;
+    color: #181F0F;
+}
+
+.adress {
+    display: flex;
+    flex-direction: column;
+    color: #181f0f73;
+    width: 100%;
+    gap: 10px;
+}
+
+.adress input {
+    border: none;
+    border-bottom: #181f0f73 1px solid;
+    font-size: 14pt;
+    color: #181F0F;
+}
+
+/* Контакты */
+.contacts {
+    display: flex;
+    flex-direction: column;
+    color: #181f0f;
+    font-size: 18pt;
+    margin-top: 50px;
+    gap: 30px;
+}
+
+.mail-number {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.rules_profile {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 50px 0;
+}
+
+.exit_profile {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.pay {
+    background: #ffffff;
+    color: #181F0F;
+    border-radius: 10px;
+    padding: 17px 12px;
+    box-shadow: 0px 5px 5px 1px #11130f42;
+    cursor: pointer;
+}
+
+.exit {
+    background-color: #181F0F;
+    padding: 15px 25px;
+    cursor: pointer;
+    color: white;
+    border-radius: 10px;
+}
+
+.exit a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.order-status {
+    width: 100%;
+    max-width: 100%;
+    border-collapse: collapse;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.order-status caption {
+    font-size: 18pt;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: #333;
+}
+
+.order-status thead {
+    background-color: #181f0f;
+    color: #ffffff;
+}
+
+.order-status th,
+.order-status td {
+    padding: 16px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+}
+
+.order-status th {
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.order-status tbody tr:hover {
+    background-color: #f9f9f9;
+    transition: background-color 0.3s ease;
+}
+
+.order-status tbody tr:nth-child(even) {
+    background-color: #f7f7f7;
+}
+
+.save_image {
+    border: 1px solid black;
+    padding: 9px 16px;
+    border-radius: 10px;
+}
+
+/* Мобильная адаптация */
+@media (max-width: 600px) {
+    .order-status {
+        font-size: 13px;
+    }
+
+    .order-status thead {
+        display: none;
+    }
+
+    .order-status tbody tr {
+        display: block;
+        margin-bottom: 20px;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        padding: 10px;
+    }
+
+    .order-status tbody td {
+        display: flex;
+        justify-content: space-between;
+        padding: 8px 12px;
+        text-align: left;
+        border: none;
+    }
+
+    .order-status tbody td::before {
+        content: attr(data-label);
+        font-weight: bold;
+        color: #555;
+    }
+}
+
+@media (max-width: 768px) {
+    .info {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .img {
+        align-items: center;
+        gap: 10px;
+    }
+
+    .img img {
+        width: 120px;
+    }
+
+    .persona {
+        font-size: 16pt;
+    }
+
+    .persona-input {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .first-lvl {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .name-input input {
+        width: 100%;
+    }
+
+    .name-input {
+        width: 100%;
+    }
+
+    .gender-select select {
+        width: 100%;
+    }
+
+    .contacts {
+        font-size: 16pt;
+    }
+
+    .mail-number {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .paper {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .exit button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 1024px) and (min-width: 769px) {
+    .info {
+        flex-direction: column;
+    }
+
+    .img {
+        gap: 10px;
+    }
+
+    .img img {
+        width: 140px;
+    }
+
+    .persona {
+        font-size: 16pt;
+    }
+
+    .persona-input {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .name-input input {
+        width: 100%;
+    }
+
+    .gender-select select {
+        width: 100%;
+    }
+
+    .contacts {
+        font-size: 16pt;
+    }
+
+    .mail-number {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .paper {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .exit button {
+        width: 100%;
+    }
+}
+
+.guest-message {
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+    color: #6b6b6b;
+}
+
+.guest-message a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.guest-message a:hover {
+    text-decoration: underline;
+}
+
+.image_block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 300px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+#imagePreview {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #ddd;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: border-color 0.3s ease;
+}
+
+.input-file-wrapper {
+    position: relative;
+    overflow: hidden;
+    display: inline-block;
+}
+
+.input-file-wrapper input[type="file"] {
+    font-size: 100px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    cursor: pointer;
+    opacity: 0;
+}
+
+.input-file-button {
+    display: inline-block;
+    padding: 10px 20px;
+    color: black;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-details {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.btn-details:hover {
+    background-color: #555;
+}
+
+.order-status .details-row td {
+    background-color: #f9f9f9;
+    padding: 10px;
+}
+
+/* «Подробнее» через <details> без JS */
+.order-status details summary {
+    list-style: none;
+    display: inline-block;
+}
+
+.order-status details summary::-webkit-details-marker {
+    display: none;
+}
+
+.order-items ul {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 10px;
+}
+
+.order-items li {
+    margin-bottom: 10px;
+}
+
+.order-items img {
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+.exit {
+    cursor: pointer;
+}
+
+a.exit {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+}

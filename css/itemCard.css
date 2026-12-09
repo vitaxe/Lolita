@@ -1,0 +1,303 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    margin: 150px auto;
+    max-width: 1500px;
+    width: 100%;
+}
+
+@media (max-width: 1500px) {
+    .card {
+        padding: 50px 10px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 1200px) {
+    .card {
+        margin-top: 70px !important;
+    }
+}
+
+.name {
+    font-size: 18pt;
+    font-weight: bold;
+    color: #181F0F;
+}
+
+.under-card {
+    display: flex;
+    gap: 50px;
+}
+
+.info-mobile {
+    display: none;
+}
+
+@media (max-width: 800px) {
+    .under-card {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .info {
+        display: none !important;
+    }
+
+    .info-mobile {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 10px;
+        max-width: 300px;
+        width: 100%;
+    }
+
+    .btns {
+        justify-content: space-between;
+    }
+}
+
+.pic img {
+    max-width: 300px;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    gap: 15px;
+}
+
+.headshot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price_new {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.price_del {
+    color: red;
+    opacity: .4;
+}
+
+.price {
+    font-size: 18pt;
+    font-weight: bold;
+}
+
+.heart-button button {
+    border: none;
+    border-radius: 40px;
+    background-color: #181F0F;
+    padding: 10px 20px;
+    font-size: 12pt;
+    font-weight: bold;
+}
+
+.heart-button img {
+    height: 40px;
+}
+
+.favImage {
+    filter: invert(100%);
+}
+
+.cart {
+    background-color: #181F0F;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    border-radius: 30px;
+}
+
+.btns {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+}
+
+.heart-button a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #fff;
+}
+
+.sizes button {
+    background-color: #181F0F;
+    color: #fff;
+    font-size: 12pt;
+    border: none;
+    border-radius: 10px;
+    padding: 9px 16px;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.sizes button.active {
+    background-color: #ffffff;
+    color: #181F0F;
+    border: 1px solid #181F0F;
+}
+
+.options {
+    font-size: 16pt;
+    color: #181F0F;
+    display: flex;
+    border-bottom: 1px solid #ccc;
+    align-items: center;
+    width: fit-content;
+    gap: 20px;
+    cursor: pointer;
+}
+
+@media (max-width: 800px) {
+
+    .options,
+    .vyvod {
+        display: none;
+    }
+
+    .under-card,
+    .headshot {
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+    }
+}
+
+.opis.active,
+.charact.active {
+    border-bottom: 1px solid black;
+}
+
+details>summary::marker {
+    display: none;
+    content: '';
+}
+
+details>summary:hover {
+    color: #84a35b;
+    cursor: pointer;
+}
+
+details>p {
+    margin: 0 0 0 100px;
+}
+
+
+.toast {
+    visibility: hidden;
+    opacity: 0;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #297530;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    z-index: 9999;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transform: translateY(-20px);
+    transition: all 0.4s ease;
+}
+
+.toast.show {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.toast.error {
+    background-color: #e74c3c;
+}
+
+/* выбор размера без JS: radio + label */
+.size-radio,
+.tab-radio {
+    display: none;
+}
+
+.sizes .size-btn {
+    background-color: #181F0F;
+    color: #fff;
+    font-size: 12pt;
+    border: 1px solid #181F0F;
+    border-radius: 10px;
+    padding: 9px 16px;
+    cursor: pointer;
+    transition: all .3s ease;
+    display: inline-block;
+}
+
+.size-radio:checked + .size-btn {
+    background-color: #ffffff;
+    color: #181F0F;
+}
+
+.sizes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+}
+
+/* кнопки-ссылки */
+a.heart-button,
+a.cart {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a.heart-button {
+    display: inline-flex;
+    align-items: center;
+    background-color: #181F0F;
+    border-radius: 40px;
+    padding: 10px 20px;
+}
+
+a.cart img {
+    margin-right: 6px;
+}
+
+/* вкладки Описание / Характеристики без JS */
+.opis,
+.charact {
+    cursor: pointer;
+}
+
+#tab-desc:checked ~ .options .opis,
+#tab-char:checked ~ .options .charact,
+#m-tab-desc:checked ~ .options .opis,
+#m-tab-char:checked ~ .options .charact {
+    border-bottom: 1px solid black;
+}
+
+.vyvod .text-char {
+    display: none;
+}
+
+#tab-char:checked ~ .vyvod .text-desc {
+    display: none;
+}
+
+#tab-char:checked ~ .vyvod .text-char {
+    display: block;
+}
