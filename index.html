@@ -19,7 +19,7 @@
             <noscript><nav class="noscript-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="aboutUs.html">О нас</a><a href="contacts.html">Контакты</a></nav></noscript>
 <span id="content" tabindex="-1"></span><main class="page-main">
 
-<section class="hero">
+<div class="hero">
     <div class="home-wrap">
         <div class="hero-text">
             <p class="hero-kicker">Магазин одежды в стиле Lolita</p>
@@ -31,9 +31,9 @@
             </div>
         </div>
     </div>
-</section>
+</div>
 
-<section class="sec">
+<div class="sec">
     <h2 class="visually-hidden">Наши акции и предложения</h2>
     <div class="home-wrap">
         <div class="sec-head center">
@@ -68,9 +68,9 @@
             </a>
         </div>
     </div>
-</section>
+</div>
 
-<section class="sec sec-dark">
+<div class="sec sec-dark">
     <div class="home-wrap">
         <div class="sec-head">
             <div>
@@ -122,9 +122,9 @@
             </a>
         </div>
     </div>
-</section>
+</div>
 
-<section class="sec">
+<div class="sec">
     <div class="home-wrap">
         <div class="promo">
             <div class="promo-text">
@@ -140,9 +140,9 @@
             </div>
         </div>
     </div>
-</section>
+</div>
 
-<section class="sec">
+<div class="sec">
     <div class="home-wrap">
         <div class="slider-container" id="home-slider">
             <input type="radio" name="slide" id="slide-1" class="slider-radio" checked>
@@ -174,14 +174,19 @@
                 </div>
             </div>
             <div class="slider-dots">
-                <label for="slide-1" aria-label="Слайд 1"></label>
-                <label for="slide-2" aria-label="Слайд 2"></label>
+                <label for="slide-1">
+                    <span class="visually-hidden">Показать слайд 1</span>
+                </label>
+
+                <label for="slide-2">
+                    <span class="visually-hidden">Показать слайд 2</span>
+                </label>
             </div>
         </div>
     </div>
-</section>
+</div>
 
-<section class="sec">
+<div class="sec">
     <div class="home-wrap story">
         <div class="story-pic"><img src="assets/pictures/main/outofspace.png" alt="Образ в стиле Lolita" loading="lazy"></div>
         <div class="story-text">
@@ -195,9 +200,9 @@
             </div>
         </div>
     </div>
-</section>
+</div>
 
-<section class="feedback" id="feedback">
+<div class="feedback" id="feedback">
     <div class="wrapper feedback-inner">
         <div class="feedback-intro">
             <h2>Обратная связь</h2>
@@ -263,7 +268,7 @@
             <button type="button" class="fb-submit" id="fb-again">Написать ещё</button>
         </div>
     </div>
-</section>
+</div>
 </main>        </div>
 
         <script src="js/footer.js"></script>
