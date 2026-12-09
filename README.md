@@ -36,6 +36,6 @@
 
 <p>୨୧ ───────────── ୨୧</p>
 
-<p>Made with ♡ and a little magic</p>
+<p> https://vitaxe.github.io/Lolita/index.html ♡ </p>
 
 </div>
