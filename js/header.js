@@ -42,7 +42,7 @@
         '<div class="nav-icon">',
         '<a href="' + root + 'catalog.html?search=1" class="search-link" aria-label="Поиск по магазину" title="Поиск"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="' + searchColor + '" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a>',
         '<a href="' + root + 'sign_in.html"><img src="' + icon('user') + '" alt="Профиль"></a>',
-        '<a href="' + root + 'favorite.html"><img src="' + icon('heart') + '" alt="Избранное"></a>',
+        '<a href="' + root + 'favorite.html"><img src="' + icon('heart') + '" alt="Избранное"><span class="cnt fav-cnt" hidden>0</span></a>',
         '<a href="' + root + 'cart.html"><img src="' + icon('bag') + '" alt="Корзина"></a>',
         '</div>',
         '</div>',
@@ -78,4 +78,20 @@
 
     /* вставка в то место страницы, где подключён скрипт (без мерцания и сдвигов) */
     script.insertAdjacentHTML('beforebegin', html);
+
+    /* число товаров в избранном на значке-сердечке */
+    function updateBadge() {
+        var n = 0;
+        try { n = JSON.parse(localStorage.getItem('lolita_favorites') || '[]').length; } catch (e) { n = 0; }
+        [].forEach.call(document.querySelectorAll('.fav-cnt'), function (el) {
+            el.textContent = n > 99 ? '99+' : n;
+            el.hidden = n === 0;
+        });
+        [].forEach.call(document.querySelectorAll('.nav-icon a[href$="favorite.html"]'), function (a) {
+            a.setAttribute('aria-label', n ? 'Избранное: ' + n : 'Избранное');
+        });
+    }
+    updateBadge();
+    window.addEventListener('lolita:favorites', updateBadge);
+    window.addEventListener('storage', updateBadge);
 })();
