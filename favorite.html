@@ -25,53 +25,25 @@
         </div>
     </div>
 
-    <div class="block_favourite">
-            <div class="card">
-                <div class="card-left">
-                    <a href="products/itemCard-4.html"><img src="products/images/dress3.jpg" alt="Платье «Розовый сад»"></a>
-                </div>
-                <div class="card-right">
-                    <h3>Платье «Розовый сад»</h3>
-                    <p class="description">Нежно-розовое платье с широкими рукавами, бантами и лёгкой многослойной юбкой.</p>
-                    <p class="price">8 700 руб.</p>
-                </div>
-                <div class="delete-btn">
-                    <a href="#" aria-label="Удалить"><img src="assets/icons/trash.png" alt="Удалить"></a>
-                </div>
-            </div>
-            <div class="card">
-                <div class="card-left">
-                    <a href="products/itemCard-8.html"><img src="products/images/shoes2.jpg" alt="Сапоги «Розовое сердечко»"></a>
-                </div>
-                <div class="card-right">
-                    <h3>Сапоги «Розовое сердечко»</h3>
-                    <p class="description">Высокие розовые сапоги на платформе с бантами и вставками в виде сердечек.</p>
-                    <p class="price">7 200 руб.</p>
-                </div>
-                <div class="delete-btn">
-                    <a href="#" aria-label="Удалить"><img src="assets/icons/trash.png" alt="Удалить"></a>
-                </div>
-            </div>
-            <div class="card">
-                <div class="card-left">
-                    <a href="products/itemCard-12.html"><img src="products/images/wig2.jpg" alt="Парик «Сахарная вата»"></a>
-                </div>
-                <div class="card-right">
-                    <h3>Парик «Сахарная вата»</h3>
-                    <p class="description">Волнистый парик с плавным переходом из лавандового в розовый и голубой.</p>
-                    <p class="price">3 500 руб.</p>
-                </div>
-                <div class="delete-btn">
-                    <a href="#" aria-label="Удалить"><img src="assets/icons/trash.png" alt="Удалить"></a>
-                </div>
-            </div>
+    <div class="block_favourite" id="fav-list"></div>
+
+    <div class="fav-empty" id="fav-empty">
+        <p class="fav-empty-title">В избранном пока пусто</p>
+        <p>Перетащите карточку товара из каталога на кнопку «Избранное» или нажмите на сердечко на карточке.</p>
+        <a class="fav-empty-btn" href="catalog.html">Перейти в каталог</a>
     </div>
+    <noscript><p class="fav-empty-note">Для списка избранного нужен JavaScript.</p></noscript>
+    <p class="fav-hint" id="fav-hint" hidden></p>
+    <p class="sr-only" id="fav-live" role="status" aria-live="polite"></p>
 </div>
 </main>        </div>
 
         <script src="js/footer.js"></script>
         <noscript><footer class="footer"><div class="wrapper"><p class="noscript-footer">© 2026 Lolita</p></div></footer></noscript>
     </div>
+<script src="products/products.js"></script>
+<script src="js/favorites.js"></script>
+<script src="js/favorite-page.js"></script>
 </body>
 
 </html>
