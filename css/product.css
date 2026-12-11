@@ -630,3 +630,18 @@
     outline: 3px solid #181f0f;
     outline-offset: 3px;
 }
+
+/* ---------- Избранное на странице товара ---------- */
+.pdp-fav.is-fav {
+    background: #ff9696;
+}
+
+.pdp-fav.is-fav svg,
+.btn-fav.is-fav svg {
+    fill: currentColor;
+}
+
+.btn-fav.is-fav {
+    background: #ff9696;
+    border-color: #ff9696;
+}

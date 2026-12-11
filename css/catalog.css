@@ -575,3 +575,28 @@ mark.hl {
         height: 32px;
     }
 }
+
+/* ================= Перетаскивание карточек в «Избранное» ================= */
+.item {
+    cursor: grab;
+}
+
+.item:active {
+    cursor: grabbing;
+}
+
+.item.dragging {
+    opacity: .45;
+    transform: scale(.97);
+}
+
+/* сердечко: активное состояние и видимость при фокусе с клавиатуры */
+.item .pick-btns a.is-fav {
+    background: #ff9696;
+}
+
+.item.in-fav .pick-btns,
+.item:focus-within .pick-btns {
+    opacity: 1;
+    transform: none;
+}
