@@ -676,11 +676,18 @@ summary:focus-visible,
 }
 
 /* плавающая кнопка «Избранное» в каталоге: сюда перетаскивают карточки */
-.fav-dock {
+.dnd-docks {
     position: fixed;
     right: 20px;
     bottom: 20px;
     z-index: 900;
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.fav-dock {
+    position: relative;
     display: flex;
     align-items: center;
     gap: 10px;
@@ -752,10 +759,19 @@ body.dnd-active .fav-dock-text {
 }
 
 @media (max-width: 600px) {
-    .fav-dock {
+    .dnd-docks {
         right: 12px;
         bottom: 12px;
-        padding: 11px 16px;
+        gap: 8px;
+    }
+
+    .fav-dock {
+        padding: 11px 14px;
+        gap: 8px;
+    }
+
+    .fav-dock-text {
+        display: none;
     }
 }
 
@@ -784,6 +800,18 @@ body.dnd-active .fav-dock-text {
 .lolita-toast.show {
     opacity: 1;
     transform: translate(-50%, 0);
+    pointer-events: auto;
+}
+
+.lolita-toast a {
+    color: #ff9696;
+    margin-left: 6px;
+    text-decoration: underline;
+    white-space: nowrap;
+}
+
+.lolita-toast a:focus-visible {
+    outline-color: #ff9696;
 }
 
 .fav-dock:focus-visible {

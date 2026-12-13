@@ -600,3 +600,13 @@ mark.hl {
     opacity: 1;
     transform: none;
 }
+
+/* кнопка-сумка на карточке: товар уже в корзине */
+.item .pick-btns a.is-cart {
+    background: #ff9696;
+}
+
+.item.in-cart .pick-btns {
+    opacity: 1;
+    transform: none;
+}
