@@ -32,7 +32,7 @@
 
     /* ---------- уведомление ---------- */
     var toastEl = null, toastTimer = null;
-    function toast(text) {
+    function toast(text, action) {
         if (!toastEl) {
             toastEl = document.createElement('div');
             toastEl.className = 'lolita-toast';
@@ -41,10 +41,18 @@
             document.body.appendChild(toastEl);
         }
         toastEl.textContent = text;
+        if (action && action.href) {
+            var a = document.createElement('a');
+            a.href = action.href;
+            a.textContent = action.label || 'Открыть';
+            toastEl.appendChild(document.createTextNode(' '));
+            toastEl.appendChild(a);
+        }
         toastEl.classList.add('show');
         clearTimeout(toastTimer);
-        toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2600);
+        toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, action ? 4500 : 2600);
     }
+    window.LolitaToast = toast;
     function addedText(title, nowFav) { return title + (nowFav ? ' — добавлено в избранное' : ' — убрано из избранного'); }
 
     /* ---------- каталог: карточки, сердечки, перетаскивание ---------- */
@@ -89,8 +97,10 @@
         dock.innerHTML =
             '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>' +
             '<span class="fav-dock-text">Избранное</span><b class="fav-dock-count">0</b>' +
-            '<span class="fav-dock-hint">Перетащите карточку сюда</span>';
-        document.body.appendChild(dock);
+            '<span class="fav-dock-hint">В избранное</span>';
+        var wrap = document.getElementById('dnd-docks');
+        if (!wrap) { wrap = document.createElement('div'); wrap.id = 'dnd-docks'; wrap.className = 'dnd-docks'; document.body.appendChild(wrap); }
+        wrap.appendChild(dock);
         dockCount = dock.querySelector('.fav-dock-count');
         updateDock();
 

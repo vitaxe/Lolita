@@ -43,7 +43,7 @@
         '<a href="' + root + 'catalog.html?search=1" class="search-link" aria-label="Поиск по магазину" title="Поиск"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="' + searchColor + '" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a>',
         '<a href="' + root + 'sign_in.html"><img src="' + icon('user') + '" alt="Профиль"></a>',
         '<a href="' + root + 'favorite.html"><img src="' + icon('heart') + '" alt="Избранное"><span class="cnt fav-cnt" hidden>0</span></a>',
-        '<a href="' + root + 'cart.html"><img src="' + icon('bag') + '" alt="Корзина"></a>',
+        '<a href="' + root + 'cart.html"><img src="' + icon('bag') + '" alt="Корзина"><span class="cnt cart-cnt" hidden>0</span></a>',
         '</div>',
         '</div>',
         '</div>',
@@ -90,8 +90,19 @@
         [].forEach.call(document.querySelectorAll('.nav-icon a[href$="favorite.html"]'), function (a) {
             a.setAttribute('aria-label', n ? 'Избранное: ' + n : 'Избранное');
         });
+        /* число единиц товара в корзине на значке-сумке */
+        var c = 0;
+        try { c = JSON.parse(localStorage.getItem('lolita_cart') || '[]').reduce(function (s, x) { return s + (x.qty || 0); }, 0); } catch (e) { c = 0; }
+        [].forEach.call(document.querySelectorAll('.cart-cnt'), function (el) {
+            el.textContent = c > 99 ? '99+' : c;
+            el.hidden = c === 0;
+        });
+        [].forEach.call(document.querySelectorAll('.nav-icon a[href$="cart.html"]'), function (a) {
+            a.setAttribute('aria-label', c ? 'Корзина: ' + c : 'Корзина');
+        });
     }
     updateBadge();
     window.addEventListener('lolita:favorites', updateBadge);
+    window.addEventListener('lolita:cart', updateBadge);
     window.addEventListener('storage', updateBadge);
 })();
