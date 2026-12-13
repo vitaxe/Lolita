@@ -23,61 +23,41 @@
         <div class="order">Ваш заказ</div>
     </div>
 
-    <div class="block_cart">
-            <div class="card">
-                <div class="card-left">
-                    <img src="products/images/dress2.jpg" alt="Платье «Тёмно-синий классик»">
-                </div>
-                <div class="card-right">
-                    <h3>Платье «Тёмно-синий классик»</h3>
-                    <p class="description">Размер: M</p>
-                    <div class="price-block">
-                        <span class="price">10 625 руб.</span>
-                        <div class="quantity-control">
-                            <input type="number" value="1" min="1" aria-label="Количество">
-                        </div>
-                    </div>
-                </div>
-                <div class="delete-btn">
-                    <a href="#" aria-label="Удалить"><img src="assets/icons/trash.png" alt="Удалить"></a>
-                </div>
-            </div>
-            <div class="card">
-                <div class="card-left">
-                    <img src="products/images/wig4.jpg" alt="Парик «Летучая мышь»">
-                </div>
-                <div class="card-right">
-                    <h3>Парик «Летучая мышь»</h3>
-                    <p class="description">Размер: не указан</p>
-                    <div class="price-block">
-                        <span class="price">3 900 руб.</span>
-                        <div class="quantity-control">
-                            <input type="number" value="1" min="1" aria-label="Количество">
-                        </div>
-                    </div>
-                </div>
-                <div class="delete-btn">
-                    <a href="#" aria-label="Удалить"><img src="assets/icons/trash.png" alt="Удалить"></a>
-                </div>
-            </div>
-    </div>
+    <div class="block_cart" id="cart-list"></div>
 
-    <div class="total-price-box">
-        <strong>Итого:</strong>
-        <span>14 525 руб.</span>
+    <div class="cart-empty" id="cart-empty" hidden>
+        <p class="cart-empty-title">Корзина пуста</p>
+        <p>Добавьте товары на странице товара кнопкой «В корзину» или перетащите карточку из каталога на кнопку «Корзина».</p>
+        <a class="cart-empty-btn" href="catalog.html">Перейти в каталог</a>
     </div>
+    <noscript><p class="cart-note">Для работы корзины нужен JavaScript.</p></noscript>
 
-    <form action="order_success.html" method="get" class="checkout-form">
-        <label><input type="radio" name="payment_method" value="cash" checked> Наличными</label>
-        <label><input type="radio" name="payment_method" value="card"> Безналичный расчёт</label>
-        <button type="submit" class="btn-checkout">Оформить заказ</button>
-    </form>
+    <div id="cart-summary" hidden>
+        <p class="cart-info" id="cart-info"></p>
+        <div class="total-price-box">
+            <strong>Итого:</strong>
+            <span id="cart-total">0 ₽</span>
+        </div>
+
+        <p class="cart-msg" id="cart-msg" role="alert" hidden></p>
+
+        <form action="order_success.html" method="get" class="checkout-form" id="cart-form">
+            <label><input type="radio" name="payment_method" value="cash" checked> Наличными</label>
+            <label><input type="radio" name="payment_method" value="card"> Безналичный расчёт</label>
+            <button type="submit" class="btn-checkout">Оформить заказ</button>
+            <button type="button" class="btn-clear" id="cart-clear">Очистить корзину</button>
+        </form>
+    </div>
+    <p class="sr-only" id="cart-live" role="status" aria-live="polite"></p>
 </div>
 </main>        </div>
 
         <script src="js/footer.js"></script>
         <noscript><footer class="footer"><div class="wrapper"><p class="noscript-footer">© 2026 Lolita</p></div></footer></noscript>
     </div>
+<script src="products/products.js"></script>
+<script src="js/favorites.js"></script>
+<script src="js/cart.js"></script>
 </body>
 
 </html>
